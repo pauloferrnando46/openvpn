@@ -1,0 +1,10 @@
+Subject: A Special Offer Just for [name]
+
+Dear [name],
+
+We are writing to you at [address] to inform you of a special offer. We have noticed you are a valued customer and would like to extend a discount to you.
+
+Please contact us at [email] to redeem this offer.
+
+Sincerely,
+The Mail Merge Team
